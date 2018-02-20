@@ -1,1 +1,1 @@
-Welcome to the DMII wiki!
+![](https://github.com/krisypon/DMII/blob/master/IntroductionR.png?raw=true)
